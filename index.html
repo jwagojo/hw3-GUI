@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Dynamic Multiplication Table</h1>
+    <form id="table-form">
+        <fieldset>
+            <legend>Please enter the table ranges</legend>            
+            <div>
+                <label for="min-col">Minimum Column Value (-50 to 50):</label>
+                <input type="number" id="min-col" name="min-col" required>
+            </div>
+            <div>
+                <label for="max-col">Maximum Column Value (-50 to 50):</label>
+                <input type="number" id="max-col" name="max-col" required>
+            </div>
+            <div>
+                <label for="min-row">Minimum Row Value (-50 to 50):</label>
+                <input type="number" id="min-row" name="min-row" required>
+            </div>
+            <div>
+                <label for="max-row">Maximum Row Value (-50 to 50):</label>
+                <input type="number" id="max-row" name="max-row" required>
+            </div>
+            <button type="submit">Regenerate Table</button>
+        </fieldset>
+    </form>
+    <div id="error-message" class="error"></div>
+    <div id="table-container">
+        </div>
+</body>
+</html>
