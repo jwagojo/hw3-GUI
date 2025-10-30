@@ -74,16 +74,22 @@ th, td {
 thead th {
     position: sticky;
     top: 0;
-    background-color: #909090;
+    background-color: #d5d4d4;
     z-index: 10;
 }
 tbody th {
     position: sticky;
     left: 0;
-    background-color: #909090;
+    background-color: #d5d4d4;
     z-index: 5;
 }
 thead th:first-child {
     left: 0;
     z-index: 15;
+}
+tbody tr:nth-child(even) {
+    background-color: #98dfe4;
+}
+tbody tr:nth-child(odd) {
+    background-color: #e4d198;
 }
